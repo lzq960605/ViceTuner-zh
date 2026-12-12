@@ -7,3 +7,14 @@ src/vt_icon_data.h
 src/*.o
 src/*.bin
 src/*.elf
+
+# 汉化分析临时文件
+_old_*.*
+_todo_*.json
+_strings_*.json
+_diff_*.py
+_extract_*.py
+_check.js
+ui/index.en.html
+src/gtavi-unlockfps.en.c
+_*.py
