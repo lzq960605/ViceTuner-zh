@@ -38,7 +38,13 @@ MAP = {
     "Live Controls": "实时控制",
     "&deg;C": "℃",
     "-- FPS": "-- 帧",
-    "v2.2.0": "v2.3.0",
+    "v2.2.0": "v2.3.1",
+    # ---------- 2.3.1 新增 ----------
+    "DualSense Shortcuts": "DualSense 快捷键",
+    "L1+R1+D-Pad live shortcuts (disable when entering phone cheat codes)":
+        "L1+R1+方向键 实时快捷键（输入手机作弊码时请关闭）",
+    "4K recommended; match PS5 &amp; in-game HDR if using 1080p on 4K TV":
+        "建议 4K 输出；在 4K 电视上用 1080p 时需匹配 PS5 与游戏内 HDR",
 
     # ---------- 预设名 ----------
     "40 &rarr; 80 FrameGen": "40 → 80 帧生成",
