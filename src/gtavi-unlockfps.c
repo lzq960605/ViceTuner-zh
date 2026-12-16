@@ -1142,12 +1142,12 @@ static int patch_gtavi_session(uint32_t pid, const char *titleid, int already_op
 
     match = verify_gtavi_process(pid, b->fps, &base);
     if (match == 0) {
-        notify("%s eboot bytes do not match supported build. Nothing changed.",
+        notify("%s eboot 字节与支持的构建不匹配，未做任何修改。",
                titleid);
         return EXIT_NO_TARGET;
     }
     if (match < 0 || !base) {
-        notify("couldn't read %s memory. Nothing changed.", titleid);
+        notify("无法读取 %s 内存，未做任何修改。", titleid);
         return EXIT_NO_TARGET;
     }
     logmsg("OK", "GTAVI verified: %s pid %u base 0x%llx", titleid, pid,
@@ -1168,7 +1168,7 @@ static int patch_gtavi_session(uint32_t pid, const char *titleid, int already_op
             build_patches(b);
             b->fps[0].rva = fps_rva0;
             b->fps[1].rva = fps_rva1;
-            notify("high-res heap not applied; using %ux%u. Start GTAVI after this payload.",
+            notify("高清堆未生效，改用 %ux%u。请在本 payload 之后启动 GTA6。",
                    g_res_w, g_res_h);
         }
     } else if (g_cfg.base_highres) {
@@ -1256,7 +1256,7 @@ static int patch_gtavi_session(uint32_t pid, const char *titleid, int already_op
         apply_site_group(pid, base, b->motion_blur, 2, "motion_blur", &mb_alr);
 
     if (!apply_site_group(pid, base, b->fps, 2, "fps_unlock", &fps_alr)) {
-        notify("write failed. Restart GTAVI and check %s", LOG_PATH);
+        notify("写入失败。请重启 GTA6 并检查 %s", LOG_PATH);
         return EXIT_WRITE_FAIL;
     }
 
@@ -1402,7 +1402,7 @@ int main(void) {
 #endif
 
     if (lock_instance(PROC_NAME, LOCK_PORT, &replaced)) {
-        notify("already running, this copy exits");
+        notify("已在运行，本实例退出");
         return EXIT_ALREADY_RUNNING;
     }
     ps5_log_open(LOG_DIR, LOG_PATH);
@@ -1426,7 +1426,7 @@ int main(void) {
         vt_bridge_set_sysinfo(detect_ps5_pro(), kernel_get_fw_version());
         sync_from_vt_config(&vcfg);
         if (vt_url[0])
-            notify_raw("ViceTuner v%s\nReady at %s", TOOL_VERSION, vt_url);
+            notify_raw("ViceTuner v%s\n已就绪：%s", TOOL_VERSION, vt_url);
     }
 #endif
     logmsg("INFO", "ViceTuner v%s started (fps=%u, res_pct=%u%%, hz=%s, out=%u, mb=%u, pro_hr=%u, pro_rt=%u, pro_taa=%u, shad=%u, refl=%u, vol=%u, lod=%u, bvh=%u, base_hr=%u, close=%u, fg=%u, lfc=%u)",

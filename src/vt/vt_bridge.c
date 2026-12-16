@@ -708,12 +708,12 @@ void vt_bridge_poll(int timeout_ms) {
                         if (g_io.log_fn)
                             g_io.log_fn("INFO", "minigame30: L1+R1+Down -> 30 FPS");
                         if (g_io.notify_fn)
-                            g_io.notify_fn("ViceTuner: Minigame Mode (30 FPS)\nPress L1+R1+Down to restore");
+                            g_io.notify_fn("ViceTuner：小游戏模式（30 帧）\n按 L1+R1+下 恢复");
                     } else {
                         if (g_io.log_fn)
                             g_io.log_fn("INFO", "minigame30: L1+R1+Down -> restored %u FPS", g_st.cfg.fps);
                         if (g_io.notify_fn)
-                            g_io.notify_fn("ViceTuner: Restored %u FPS", g_st.cfg.fps);
+                            g_io.notify_fn("ViceTuner：已恢复 %u 帧", g_st.cfg.fps);
                     }
                 } else if ((edge & (VT_PAD_DPAD_LEFT | VT_PAD_DPAD_RIGHT)) &&
                            (now - g_last_shortcut_ms >= 350u)) {
@@ -737,12 +737,12 @@ void vt_bridge_poll(int timeout_ms) {
                                     (edge & VT_PAD_DPAD_RIGHT) ? "Right" : "Left",
                                     next_p, vt_preset_name(next_p));
                     if (g_io.notify_fn)
-                        g_io.notify_fn("ViceTuner: Preset %u/%u\n%s",
+                        g_io.notify_fn("ViceTuner：预设 %u/%u\n%s",
                                        next_p + 1u, VT_PRESET_COUNT, vt_preset_name(next_p));
                 } else if ((edge & VT_PAD_DPAD_UP) && (now - g_last_shortcut_ms >= 800u)) {
                     g_last_shortcut_ms = now;
                     if (g_st.fg_reg_state != 0u && g_st.cfg.fg != 0u) {
-                        static const char *const mnames[3] = { "Low-Latency 2x", "Smooth 2x", "Smooth 3x" };
+                        static const char *const mnames[3] = { "低延迟 2x", "平滑 2x", "平滑 3x" };
                         uint32_t max_modes = g_st.hz120_active ? 3u : 2u;
                         g_st.cfg.fg_mode = (g_st.cfg.fg_mode + 1u) % max_modes;
                         if (!g_pause_120_active)
@@ -752,18 +752,18 @@ void vt_bridge_poll(int timeout_ms) {
                         if (g_io.log_fn)
                             g_io.log_fn("INFO", "shortcuts: L1+R1+Up -> FG mode %s", mnames[g_st.cfg.fg_mode]);
                         if (g_io.notify_fn)
-                            g_io.notify_fn("ViceTuner: FrameGen -> %s", mnames[g_st.cfg.fg_mode]);
+                            g_io.notify_fn("ViceTuner：帧生成 → %s", mnames[g_st.cfg.fg_mode]);
                     } else if (g_io.notify_fn) {
-                        g_io.notify_fn("ViceTuner: FrameGen is OFF\nEnable in Web UI before launch");
+                        g_io.notify_fn("ViceTuner：帧生成已关闭\n请先在网页界面开启后再启动游戏");
                     }
                 } else if ((edge & VT_PAD_R3) && (now - g_last_shortcut_ms >= 350u)) {
                     g_last_shortcut_ms = now;
                     if (g_st.drs_max_pct == 0u) {
                         if (g_io.notify_fn)
-                            g_io.notify_fn("ViceTuner: Live Render Scale\nSet Render Scale > 0%% before launch");
+                            g_io.notify_fn("ViceTuner：实时渲染比例\n请先把渲染比例设为 > 0 并重启");
                     } else if (g_st.drs_max_pct <= 45u) {
                         if (g_io.notify_fn)
-                            g_io.notify_fn("ViceTuner: Render Scale 45%%\nRaise boot Render Scale to cycle higher");
+                            g_io.notify_fn("ViceTuner：渲染比例 45%%\n提高启动渲染比例可切换更高");
                     } else {
                         uint32_t cur_p = g_st.drs_pct ? g_st.drs_pct : g_st.drs_max_pct;
                         uint32_t next_p = next_live_res_pct(cur_p, g_st.drs_max_pct);
@@ -776,7 +776,7 @@ void vt_bridge_poll(int timeout_ms) {
                             g_io.log_fn("INFO", "shortcuts: L1+R1+R3 -> live render scale %u%% (%ux%u, max %u%%)",
                                         next_p, rw, rh, g_st.drs_max_pct);
                         if (g_io.notify_fn)
-                            g_io.notify_fn("ViceTuner: Render Scale %u%% (%ux%u)\nL1+R1+R3 to cycle (max %u%%)",
+                            g_io.notify_fn("ViceTuner：渲染比例 %u%%（%ux%u）\nL1+R1+R3 切换（上限 %u%%）",
                                            next_p, rw, rh, g_st.drs_max_pct);
                     }
                 }

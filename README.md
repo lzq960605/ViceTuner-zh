@@ -1,4 +1,15 @@
-<p align="center">
+> ## 简体中文汉化版（余温汉化）
+> 本仓库是 [HSgod/ViceTuner](https://github.com/HSgod/ViceTuner) 的简体中文分支（v2.4.0）。
+>
+> * Web UI 全部界面文案已汉化：4 页标签、设置项、说明、预设名、提示
+> * 主机通知文案已汉化：就绪、小游戏模式、实时渲染比例、写入失败等
+> * 技术名词保留原文：PSSR / VRR / LOD / OLED / RCAS / TAA2U / ATW / DRS
+>
+> **下载**：Releases 里的 `ViceTuner_v2.4.0.elf`
+> **汉化**：余温 · [github.com/lzq960605](https://github.com/lzq960605)
+>
+> ---
+><p align="center">
   <img src="assets/banner.jpg?v=2.2.0" alt="ViceTuner — GTA VI FPS Unlocker, Frame Generation, PS5 ReShade & Live Tuner" width="100%" />
 </p>
 

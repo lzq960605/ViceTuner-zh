@@ -189,37 +189,37 @@ details.acc .list{border:0;border-radius:0;background:transparent}
   <h1>ViceTuner <span class="ver" id="ver">v2.4.0</span></h1>
 </div>
 <div class="hero-stats">
-  <span class="chip fps" id="fps">-- FPS</span>
-  <span class="chip" id="tmp" style="display:none">--&deg;C</span>
-  <span class="chip"><span class="dot" id="dot"></span><span id="st">Waiting for GTA VI</span></span>
+  <span class="chip fps" id="fps">-- 帧</span>
+  <span class="chip" id="tmp" style="display:none">--℃</span>
+  <span class="chip"><span class="dot" id="dot"></span><span id="st">等待 GTA VI 启动</span></span>
 </div>
 </div>
 </header>
 
 <div class="wrap">
 <nav class="tabs" role="tablist">
-  <button class="tab active" data-tab="0">Quick</button>
-  <button class="tab" data-tab="1">Tuning</button>
-  <button class="tab" data-tab="2">Visuals</button>
-  <button class="tab" data-tab="3">System</button>
+  <button class="tab active" data-tab="0">快速</button>
+  <button class="tab" data-tab="1">调校</button>
+  <button class="tab" data-tab="2">画面</button>
+  <button class="tab" data-tab="3">系统</button>
 </nav>
 
-<div class="warn-bar err" id="warnBar"><b>Compatibility warning:</b> Occupied .text cave detected (likely VI-Patch or another GTAVI patch) &mdash; Frame Generation could not attach. Disable other GTAVI patches and restart the game.</div>
+<div class="warn-bar err" id="warnBar"><b>兼容性警告：</b> 检测到 .text 代码洞被占用（可能是 VI-Patch 或其它 GTAVI 补丁）——帧生成无法挂载。请关闭其它 GTAVI 补丁并重启游戏。</div>
 <div class="warn-bar" id="compatBar"></div>
-<div class="sys-bar" id="sysBar"><span>Detecting console &amp; display...</span></div>
+<div class="sys-bar" id="sysBar"><span>正在检测主机与显示设备…</span></div>
 
 <!-- TAB 0: QUICK -->
 <section class="pane active" id="pane0">
   <div class="sec" id="secBase">
-    <div class="sec-h"><span class="sec-t">PS5 Fat / Slim Presets</span><span class="sec-note">1-click apply &amp; save</span></div>
+    <div class="sec-h"><span class="sec-t">PS5 厚机 / 薄机预设</span><span class="sec-note">一键应用并保存</span></div>
     <div class="grid" id="pBase"></div>
   </div>
   <div class="sec" id="secPro">
-    <div class="sec-h"><span class="sec-t">PS5 Pro Presets</span><span class="sec-note">1-click apply &amp; save</span></div>
+    <div class="sec-h"><span class="sec-t">PS5 Pro 预设</span><span class="sec-note">一键应用并保存</span></div>
     <div class="grid" id="pPro"></div>
   </div>
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">Essential Live Controls</span><span class="sec-note">Changes apply immediately</span></div>
+    <div class="sec-h"><span class="sec-t">常用实时控制</span><span class="sec-note">修改立即生效</span></div>
     <div class="list" id="quickLive"></div>
   </div>
 </section>
@@ -227,74 +227,74 @@ details.acc .list{border:0;border-radius:0;background:transparent}
 <!-- TAB 1: TUNING -->
 <section class="pane" id="pane1">
   <details class="acc" open>
-    <summary><span>Display &amp; Resolution</span><span class="acc-s">FPS, Render %, Output, Hz, DRS, LFC</span></summary>
+    <summary><span>显示与分辨率</span><span class="acc-s">帧率、渲染比例、输出、刷新率、DRS、LFC</span></summary>
     <div class="list" id="tunDisp"></div>
   </details>
   <details class="acc" open>
-    <summary><span>Frame Generation &amp; Post-FX</span><span class="acc-s">Mode, ATW, Reflex, RCAS, Depth FX</span></summary>
+    <summary><span>帧生成与后期</span><span class="acc-s">模式、ATW、Reflex、RCAS、景深</span></summary>
     <div class="list" id="tunFg"></div>
   </details>
   <details class="acc">
-    <summary><span>Graphics, Memory &amp; Extras</span><span class="acc-s">Shadows, Reflections, LOD, Heap, Shortcuts</span></summary>
+    <summary><span>画面、内存与扩展</span><span class="acc-s">阴影、反射、LOD、内存堆、快捷键</span></summary>
     <div class="list" id="tunGfx"></div>
   </details>
   <div class="actions">
-    <button class="btn btn-pri" id="btnSaveCfg">Save Settings</button>
-    <button class="btn btn-sec" id="btnResetCfg">Reset Defaults</button>
+    <button class="btn btn-pri" id="btnSaveCfg">保存设置</button>
+    <button class="btn btn-sec" id="btnResetCfg">恢复默认</button>
   </div>
 </section>
 
 <!-- TAB 2: VISUALS -->
 <section class="pane" id="pane2">
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">Timecycle Visual Profiles</span><span class="sec-note">Instant live &middot; zero flicker</span></div>
+    <div class="sec-h"><span class="sec-t">Timecycle 画面风格</span><span class="sec-note">实时生效 · 零闪烁</span></div>
     <div class="grid-vis" id="presets"></div>
   </div>
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">Color, Exposure &amp; PostFX</span><span class="sec-note">Instant live</span></div>
+    <div class="sec-h"><span class="sec-t">色彩、曝光与后期</span><span class="sec-note">实时生效</span></div>
     <div class="list" id="sliders"></div>
-    <div class="actions"><button class="btn btn-sec" id="btnResetSliders">Reset Sliders</button></div>
+    <div class="actions"><button class="btn btn-sec" id="btnResetSliders">重置滑块</button></div>
   </div>
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">Camera &amp; Anti-Downgrade</span><span class="sec-note">Instant live</span></div>
+    <div class="sec-h"><span class="sec-t">镜头与防降质</span><span class="sec-note">实时生效</span></div>
     <div class="list" id="camRows"></div>
-    <div class="actions"><button class="btn btn-sec" id="btnResetCam">Reset Camera &amp; Anti-Downgrade</button></div>
+    <div class="actions"><button class="btn btn-sec" id="btnResetCam">重置镜头与防降质</button></div>
   </div>
 </section>
 
 <!-- TAB 3: SYSTEM -->
 <section class="pane" id="pane3">
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">Live Frame-Time &amp; Telemetry</span><span class="sec-note">16.7 ms = 60 FPS &middot; 25 ms = 40 FPS</span></div>
+    <div class="sec-h"><span class="sec-t">实时帧时间与遥测</span><span class="sec-note">16.7 ms = 60 帧 · 25 ms = 40 帧</span></div>
     <div class="ft-box">
-      <div class="ft-hdr" id="infoTxt">Telemetry loading...</div>
+      <div class="ft-hdr" id="infoTxt">遥测加载中…</div>
       <canvas id="ftCvs" width="600" height="90"></canvas>
     </div>
   </div>
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">Runtime Diagnostics</span><span class="sec-note">Live hook &amp; memory status</span></div>
+    <div class="sec-h"><span class="sec-t">运行时诊断</span><span class="sec-note">实时钩子与内存状态</span></div>
     <div class="list">
-      <div class="diag-grid" id="diagGrid"><div class="d-item">Status<b>Tap Refresh</b></div></div>
+      <div class="diag-grid" id="diagGrid"><div class="d-item">状态<b>点击刷新</b></div></div>
     </div>
-    <div class="actions"><button class="btn btn-sec" id="btnRefDiag">Refresh Diagnostics</button></div>
+    <div class="actions"><button class="btn btn-sec" id="btnRefDiag">刷新诊断</button></div>
   </div>
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">DualSense In-Game Shortcuts</span><span class="sec-note" id="scNote">Hold L1 + R1 (L2/R2 released)</span></div>
+    <div class="sec-h"><span class="sec-t">DualSense 游戏内快捷键</span><span class="sec-note" id="scNote">按住 L1 + R1（松开 L2/R2）</span></div>
     <div class="list" id="scList">
-      <div class="row"><div><div class="rl">L1 + R1 + D-Pad Up</div><div class="rs">Cycle FrameGen mode (Low-Latency / Smooth 2x / Smooth 3x)</div></div></div>
-      <div class="row"><div><div class="rl">L1 + R1 + D-Pad Down</div><div class="rs">Toggle 30 FPS Minigame Mode (when FPS cap &gt; 30)</div></div></div>
-      <div class="row"><div><div class="rl">L1 + R1 + D-Pad Left / Right</div><div class="rs">Cycle all 16 ReShade visual profiles live</div></div></div>
-      <div class="row"><div><div class="rl">L1 + R1 + R3</div><div class="rs">Cycle live Render Scale % (45% up to boot ceiling; needs res_pct &gt; 0)</div></div></div>
+      <div class="row"><div><div class="rl">L1 + R1 + 十字键上</div><div class="rs">切换帧生成模式（低延迟 / 平滑 2x / 平滑 3x）</div></div></div>
+      <div class="row"><div><div class="rl">L1 + R1 + 十字键下</div><div class="rs">切换 30 帧小游戏模式（帧率上限 &gt; 30 时）</div></div></div>
+      <div class="row"><div><div class="rl">L1 + R1 + 十字键左/右</div><div class="rs">实时循环 16 个 ReShade 画面风格</div></div></div>
+      <div class="row"><div><div class="rl">L1 + R1 + R3</div><div class="rs">实时切换渲染比例 %（45% 到启动上限；需要 res_pct &gt; 0）</div></div></div>
     </div>
   </div>
   <div class="sec">
-    <div class="sec-h"><span class="sec-t">Support &amp; Config Sharing</span><span class="sec-note">No FTP needed &middot; LAN IP auto-redacted</span></div>
+    <div class="sec-h"><span class="sec-t">支持与配置分享</span><span class="sec-note">无需 FTP · 局域网 IP 自动打码</span></div>
     <div class="actions">
-      <button class="btn btn-pri" id="btnCopyRep">Copy Report (Discord)</button>
-      <button class="btn btn-sec" id="btnDlRep">Download Report (.txt)</button>
-      <button class="btn btn-sec" id="btnGhIssue">Open GitHub Issue</button>
-      <button class="btn btn-sec" id="btnCopyCfg">Copy Config</button>
-      <button class="btn btn-sec" id="btnImpCfg">Import Config</button>
+      <button class="btn btn-pri" id="btnCopyRep">复制报告（Discord）</button>
+      <button class="btn btn-sec" id="btnDlRep">下载报告（.txt）</button>
+      <button class="btn btn-sec" id="btnGhIssue">打开 GitHub Issue</button>
+      <button class="btn btn-sec" id="btnCopyCfg">复制配置</button>
+      <button class="btn btn-sec" id="btnImpCfg">导入配置</button>
     </div>
   </div>
 </section>
@@ -303,83 +303,83 @@ details.acc .list{border:0;border-radius:0;background:transparent}
 <div class="toast" id="toast"></div>
 <script>
 const BASE_PRESETS=[
-  {n:'40 &rarr; 80 FrameGen',d:'50% Res &middot; LOD 80% &middot; 120Hz VRR &middot; Smooth 2x &middot; LowShad/Refl/Vol',t:'Recommended',c:{fps:40,fg:1,fg_mode:1,refresh_hz:0,res_pct:50,output_res:0,motion_blur:0,low_shadows:1,low_reflections:1,low_volumetric:1,low_bvh:0,lod_scale:80,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
-  {n:'30 &rarr; 60 FrameGen',d:'50% Res &middot; LOD 80% &middot; Smooth 2x &middot; Best for 60Hz TVs',t:'60 Hz TV',c:{fps:30,fg:1,fg_mode:1,refresh_hz:0,res_pct:50,output_res:0,motion_blur:0,low_shadows:1,low_reflections:1,low_volumetric:1,low_bvh:0,lod_scale:80,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
-  {n:'Locked 40 FPS',d:'55% Res &middot; 120Hz Auto &middot; Native (No FG) &middot; NoMB',t:'120 Hz',c:{fps:40,fg:0,refresh_hz:0,res_pct:55,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
-  {n:'Unlocked 60 FPS',d:'50% Res (1080p&rarr;4K) &middot; 60Hz VRR &middot; Native',t:'VRR 60',c:{fps:60,fg:0,refresh_hz:60,res_pct:50,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}}
+  {n:'40 → 80 帧生成',d:'50% 渲染 · LOD 80% · 120Hz VRR · 平滑 2x · 低阴影/反射/体积',t:'推荐',c:{fps:40,fg:1,fg_mode:1,refresh_hz:0,res_pct:50,output_res:0,motion_blur:0,low_shadows:1,low_reflections:1,low_volumetric:1,low_bvh:0,lod_scale:80,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
+  {n:'30 → 60 帧生成',d:'50% 渲染 · LOD 80% · 平滑 2x · 适合 60Hz 电视',t:'60Hz 电视',c:{fps:30,fg:1,fg_mode:1,refresh_hz:0,res_pct:50,output_res:0,motion_blur:0,low_shadows:1,low_reflections:1,low_volumetric:1,low_bvh:0,lod_scale:80,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
+  {n:'锁定 40 帧',d:'55% 渲染 · 120Hz 自动 · 原生（无帧生成）· 无动态模糊',t:'120 Hz',c:{fps:40,fg:0,refresh_hz:0,res_pct:55,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
+  {n:'解锁 60 帧',d:'50% 渲染（1080p→4K）· 60Hz VRR · 原生',t:'VRR 60',c:{fps:60,fg:0,refresh_hz:60,res_pct:50,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}}
 ];
 const PRO_PRESETS=[
-  {n:'40 &rarr; 80 FrameGen',d:'60% Res (PSSR) &middot; 120Hz VRR &middot; Smooth 2x',t:'Recommended',c:{fps:40,fg:1,fg_mode:1,refresh_hz:0,res_pct:60,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
-  {n:'30 &rarr; 60 FrameGen',d:'60% Res (PSSR) &middot; Smooth 2x &middot; Best for 60Hz TVs',t:'60 Hz TV',c:{fps:30,fg:1,fg_mode:1,refresh_hz:0,res_pct:60,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
-  {n:'Locked 40 FPS',d:'60% Res &middot; 120Hz Auto &middot; Native PSSR',t:'120 Hz',c:{fps:40,fg:0,refresh_hz:0,res_pct:60,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
-  {n:'HighRes 80%',d:'3072&times;1728 PSSR &middot; Pro HighRes &middot; 40 FPS',t:'Quality',c:{fps:40,fg:0,refresh_hz:0,res_pct:80,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:1,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}}
+  {n:'40 → 80 帧生成',d:'60% 渲染（PSSR）· 120Hz VRR · 平滑 2x',t:'推荐',c:{fps:40,fg:1,fg_mode:1,refresh_hz:0,res_pct:60,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
+  {n:'30 → 60 帧生成',d:'60% 渲染（PSSR）· 平滑 2x · 适合 60Hz 电视',t:'60Hz 电视',c:{fps:30,fg:1,fg_mode:1,refresh_hz:0,res_pct:60,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
+  {n:'锁定 40 帧',d:'60% 渲染 · 120Hz 自动 · 原生 PSSR',t:'120 Hz',c:{fps:40,fg:0,refresh_hz:0,res_pct:60,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}},
+  {n:'高清 80%',d:'3072×1728 PSSR · Pro 高清堆 · 40 帧',t:'画质',c:{fps:40,fg:0,refresh_hz:0,res_pct:80,output_res:0,motion_blur:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,pro_highres:1,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1}}
 ];
 const VIS_PRESETS=[
-  {id:0,n:'Stock',d:'Original Rockstar lighting &amp; colors',c:'#8e8e93'},
-  {id:1,n:'Vice City Neon',d:'Vibrant neon glow &amp; magenta/cyan pop',c:'#f472b6'},
-  {id:2,n:'Crisp & Clear',d:'Clean lens (no grain/vignette) + far LOD',c:'#38bdf8'},
-  {id:3,n:'Filmic Cinema',d:'Hable filmic curve with deeper contrast',c:'#f59e0b'},
-  {id:4,n:'Clear Night',d:'2.5x stars &amp; neon reflections at night',c:'#818cf8'},
-  {id:5,n:'Miami Sunset',d:'Warm golden-hour amber &amp; tropical bloom',c:'#fb923c'},
-  {id:6,n:'OLED True Black',d:'Deep OLED blacks &amp; punchy highlights',c:'#0a84ff'},
-  {id:7,n:'Natural Daylight',d:'Neutral photorealistic balance',c:'#34d399'},
-  {id:8,n:'Gritty Liberty',d:'Cool desaturated GTA IV atmosphere',c:'#64748b'},
-  {id:9,n:'Neo-Noir B&W',d:'High-contrast monochrome cinema',c:'#e4e4e7'},
-  {id:10,n:'Cyberpunk 2084',d:'Cool cyan nights &amp; 2.8x neon reflections',c:'#06b6d4'},
-  {id:11,n:'80s VHS Retro',d:'Warm analog tape glow, grain &amp; lifted blacks',c:'#c084fc'},
-  {id:12,n:'Tropical HDR',d:'Bright Leonida beach colors &amp; far horizon',c:'#2dd4bf'},
-  {id:13,n:'Teal & Orange',d:'Hollywood blockbuster filmic color grading',c:'#ea580c'},
-  {id:14,n:'Vintage Sepia',d:'Warm sun-bleached analog film postcard',c:'#b45309'},
-  {id:15,n:'Emerald Cinema',d:'Cool emerald-green film tint &amp; deep shadows',c:'#22c55e'}
+  {id:0,n:'原版',d:'Rockstar 原版光照与色彩',c:'#8e8e93'},
+  {id:1,n:'罪恶都市霓虹',d:'浓烈霓虹辉光，洋红/青色更突出',c:'#f472b6'},
+  {id:2,n:'清晰锐利',d:'干净镜头（无颗粒/暗角）+ 更远 LOD',c:'#38bdf8'},
+  {id:3,n:'电影胶片',d:'Hable 电影曲线，对比更深',c:'#f59e0b'},
+  {id:4,n:'清澈夜景',d:'夜晚 2.5 倍星空与霓虹反射',c:'#818cf8'},
+  {id:5,n:'迈阿密日落',d:'温暖黄金时刻琥珀色与热带光晕',c:'#fb923c'},
+  {id:6,n:'OLED 真黑',d:'OLED 深黑与高冲击高光',c:'#0a84ff'},
+  {id:7,n:'自然日光',d:'中性写实平衡',c:'#34d399'},
+  {id:8,n:'硬派自由城',d:'冷色调低饱和 GTA IV 氛围',c:'#64748b'},
+  {id:9,n:'新黑色电影 黑白',d:'高对比黑白电影感',c:'#e4e4e7'},
+  {id:10,n:'赛博朋克 2084',d:'冷青色夜晚与 2.8 倍霓虹反射',c:'#06b6d4'},
+  {id:11,n:'80 年代 VHS 复古',d:'温暖磁带光晕、颗粒与提亮的黑位',c:'#c084fc'},
+  {id:12,n:'热带 HDR',d:'明亮的 Leonida 海滩色彩与更远地平线',c:'#2dd4bf'},
+  {id:13,n:'青橙色调',d:'好莱坞大片调色',c:'#ea580c'},
+  {id:14,n:'复古棕褐',d:'暖色日晒褪色胶片明信片',c:'#b45309'},
+  {id:15,n:'翡翠电影',d:'冷翠绿胶片色调与深阴影',c:'#22c55e'}
 ];
 const QUICK_CFG=[
-  {k:'fg',l:'Frame Generation',s:'Enable before launch (64 MB pool); pause/resume live once active',t:'sw',live:1},
-  {k:'fg_mode',l:'FrameGen Mode',s:'Smooth 2x recommended &middot; Low-Latency (0 holdback) &middot; Smooth 3x (30&rarr;90 / 40&rarr;120)',t:'seg',vals:[0,1,2],names:['Low-Lat','Smooth 2x','Smooth 3x'],live:1,dis:()=>!+state.config.fg?'Enable Frame Generation first':''},
-  {k:'fg_sharpness',l:'GPU RCAS Sharpness',s:'Motion-Aware RCAS (uniform in Smooth 2x; 20-35% recommended)',t:'seg',vals:[0,20,35,50,70],names:['OFF','20%','35%','50%','70%'],live:1,dis:()=>!+state.config.fg?'Enable Frame Generation first':''},
-  {k:'weather_fix',l:'Dynamic Weather',s:'Switches seasonal weather cycle gradually over a few minutes',t:'sel',vals:[0,1,2,3,4,5],names:['OFF','Auto (Chapter)','Foggy','Rainy','Sunny','Stormy'],live:1}
+  {k:'fg',l:'帧生成',s:'启动前开启（64MB 内存池）；激活后可实时暂停/恢复',t:'sw',live:1},
+  {k:'fg_mode',l:'帧生成模式',s:'推荐 平滑 2x · 低延迟（0 保持）· 平滑 3x（30→90 / 40→120）',t:'seg',vals:[0,1,2],names:['低延迟','平滑 2x','平滑 3x'],live:1,dis:()=>!+state.config.fg?'请先开启帧生成':''},
+  {k:'fg_sharpness',l:'GPU RCAS 锐化',s:'运动感知 RCAS（平滑 2x 下统一；推荐 20-35%）',t:'seg',vals:[0,20,35,50,70],names:['OFF','20%','35%','50%','70%'],live:1,dis:()=>!+state.config.fg?'请先开启帧生成':''},
+  {k:'weather_fix',l:'动态天气',s:'几分钟内逐渐切换季节天气',t:'sel',vals:[0,1,2,3,4,5],names:['OFF','自动（章节）','雾天','雨天','晴天','暴风雨'],live:1}
 ];
 const TUN_DISP=[
-  {k:'fps',l:'FPS Cap',s:'30 for 30&rarr;60/90 FG, 40 for 120Hz, 60 for VRR',t:'seg',vals:[30,40,60],names:['30','40','60'],live:1},
-  {k:'res_pct',l:'Render Scale %',s:'50-60% ideal for FG; &gt;66% needs HighRes Heap (&le;90% safe; 100% OOM risk)',t:'sel',vals:[0,45,50,55,60,65,70,80,90,100],names:['Stock','45%','50%','55%','60%','65%','70%','80%','90%','100%']},
-  {k:'output_res',l:'Output Resolution',s:'4K recommended; match PS5 &amp; in-game HDR if using 1080p',t:'seg',vals:[0,1440,1080],names:['4K','1440p','1080p']},
-  {k:'refresh_hz',l:'HDMI Refresh Rate',s:'Auto enables 120Hz when TV supports it',t:'seg',vals:[0,60,120],names:['Auto','60 Hz','120 Hz']},
-  {k:'drs',l:'Dynamic Resolution (DRS)',s:'Scales render % down live (clamped &le; FPS cap; needs res_pct &gt; 0; active downscaling can offset mirrors)',t:'seg',vals:[0,30,40,60],names:['OFF','30','40','60'],live:1},
-  {k:'lfc',l:'VRR LFC',s:'Zero-cost flip-rate LFC for 120Hz VRR when FG is OFF',t:'sw',live:1,dis:()=>+state.config.fg&&!state.no_fg?'Not used while Frame Generation is on':(state.vrr_on===0?'PS5 HDMI VRR is OFF':'')}
+  {k:'fps',l:'帧率上限',s:'30→60/90 帧生成填 30，120Hz 填 40，VRR 填 60',t:'seg',vals:[30,40,60],names:['30','40','60'],live:1},
+  {k:'res_pct',l:'渲染比例 %',s:'帧生成推荐 50-60%；&gt;66% 需要高清堆（≤90% 安全；100% 有 OOM 风险）',t:'sel',vals:[0,45,50,55,60,65,70,80,90,100],names:['原版','45%','50%','55%','60%','65%','70%','80%','90%','100%']},
+  {k:'output_res',l:'输出分辨率',s:'4K recommended; match PS5 &amp; in-game HDR if using 1080p',t:'seg',vals:[0,1440,1080],names:['4K','1440p','1080p']},
+  {k:'refresh_hz',l:'HDMI 刷新率',s:'电视支持时自动启用 120Hz',t:'seg',vals:[0,60,120],names:['自动','60 Hz','120 Hz']},
+  {k:'drs',l:'动态分辨率（DRS）',s:'实时下调渲染 %（不超过帧率上限；需 res_pct &gt; 0；主动降采样可能影响镜面反射）',t:'seg',vals:[0,30,40,60],names:['OFF','30','40','60'],live:1},
+  {k:'lfc',l:'VRR 低帧补偿',s:'帧生成关闭时，为 120Hz VRR 提供零开销的翻转率 LFC',t:'sw',live:1,dis:()=>+state.config.fg&&!state.no_fg?'帧生成开启时不使用':(state.vrr_on===0?'PS5 HDMI VRR 未开启':'')}
 ];
 const TUN_FG=[
-  {k:'fg',l:'Frame Generation',s:'Native PS5 Oberon GPU compute shader (enable before launch)',t:'sw',live:1},
-  {k:'fg_mode',l:'FG Mode',s:'Low-Latency 2x &middot; Smooth 2x (recommended) &middot; Smooth 3x (30&rarr;90 / 40&rarr;120)',t:'seg',vals:[0,1,2],names:['Low-Lat','Smooth 2x','Smooth 3x'],live:1,dis:()=>!+state.config.fg?'Enable Frame Generation first':''},
-  {k:'atw',l:'DualSense ATW',s:'Right-stick camera prediction in Low-Latency mode (-8 to 12.5 ms)',t:'sw',live:1,dis:()=>!+state.config.fg?'Enable Frame Generation first':''},
-  {k:'reflex',l:'PS5 Reflex / Anti-Lag',s:'Caps CPU render queue to 1 frame via GPU EOP fence',t:'sw',live:1,dis:()=>!+state.config.fg?'Enable Frame Generation first':''},
-  {k:'fg_sharpness',l:'PS5 GPU RCAS Sharpness',s:'Motion-Aware RCAS (uniform on real + FG frames in Smooth 2x; 0 ms when OFF)',t:'sel',vals:[0,20,35,50,70,85,100],names:['OFF','20%','35%','50%','70%','85%','100%'],live:1,dis:()=>!+state.config.fg?'Enable Frame Generation first':''},
-  {k:'fg_depth_fx',l:'Depth-Based GPU Effect',s:'FG Sharpen (requires RCAS &gt; 0%; 50%+ can accentuate silhouette edges) or Depth DoF',t:'seg',vals:[0,1,2],names:['OFF','FG Sharpen','Depth DoF'],live:1,dis:()=>!+state.config.fg?'Enable Frame Generation first':''},
-  {k:'fg_dof_focus',l:'DoF Focus Distance',s:'Reversed-Z focal plane for Depth DoF',t:'sel',vals:[20,35,50,65,80],names:['Very Near','Near','Balanced','Medium','Far'],live:1,dis:()=>!(+state.config.fg&&+state.config.fg_depth_fx===2)?'Select Depth DoF above':''}
+  {k:'fg',l:'帧生成',s:'PS5 Oberon GPU 原生计算着色器（启动前开启）',t:'sw',live:1},
+  {k:'fg_mode',l:'帧生成模式',s:'低延迟 2x · 平滑 2x（推荐）· 平滑 3x（30→90 / 40→120）',t:'seg',vals:[0,1,2],names:['低延迟','平滑 2x','平滑 3x'],live:1,dis:()=>!+state.config.fg?'请先开启帧生成':''},
+  {k:'atw',l:'DualSense 异步时间扭曲',s:'低延迟模式下右摇杆镜头预测（-8 到 12.5 ms）',t:'sw',live:1,dis:()=>!+state.config.fg?'请先开启帧生成':''},
+  {k:'reflex',l:'PS5 Reflex 低延迟',s:'通过 GPU EOP 栅栏把 CPU 渲染队列限制为 1 帧',t:'sw',live:1,dis:()=>!+state.config.fg?'请先开启帧生成':''},
+  {k:'fg_sharpness',l:'PS5 GPU RCAS 锐化',s:'运动感知 RCAS（平滑 2x 下真实帧与生成帧一致；关闭时 0 ms）',t:'sel',vals:[0,20,35,50,70,85,100],names:['OFF','20%','35%','50%','70%','85%','100%'],live:1,dis:()=>!+state.config.fg?'请先开启帧生成':''},
+  {k:'fg_depth_fx',l:'基于深度的 GPU 效果',s:'帧生成锐化（需要 RCAS &gt; 0%；50% 以上可能凸显轮廓边缘）或景深',t:'seg',vals:[0,1,2],names:['OFF','帧生成锐化','景深'],live:1,dis:()=>!+state.config.fg?'请先开启帧生成':''},
+  {k:'fg_dof_focus',l:'景深对焦距离',s:'景深的 Reversed-Z 焦平面',t:'sel',vals:[20,35,50,65,80],names:['极近','近','均衡','中','远'],live:1,dis:()=>!(+state.config.fg&&+state.config.fg_depth_fx===2)?'请选择上方的景深':''}
 ];
 const TUN_GFX=[
-  {k:'motion_blur',l:'Motion Blur',s:'OFF recommended for FrameGen &amp; sharp pans',t:'sw'},
-  {k:'low_shadows',l:'Low Shadows Tier',s:'Tier 1 = 1280 map (best look); 2-3 = aggressive cuts',t:'seg',vals:[0,1,2,3],names:['Stock','T1','T2','T3']},
-  {k:'low_reflections',l:'Low Reflections',s:'128px reflection map for extra GPU headroom',t:'sw'},
-  {k:'low_volumetric',l:'Low Volumetrics',s:'Lighter clouds &amp; fog raymarching',t:'sw'},
-  {k:'low_bvh',l:'Low RT BVH',s:'Lighter RT acceleration structure',t:'sw'},
-  {k:'lod_scale',l:'Boot LOD Scale',s:'Draw distance % (Stock = default)',t:'sel',vals:[0,60,70,80,90,100],names:['Stock','60%','70%','80%','90%','100%']},
-  {k:'pro_highres',l:'PS5 Pro HighRes Heap',s:'Required for res_pct &gt; 66% on PS5 Pro',t:'sw',m:'pro'},
-  {k:'base_highres',l:'Base PS5 HighRes Heap',s:'Experimental heap expansion for res_pct &gt; 67% (incompatible with FG)',t:'sw',m:'base',dis:()=>+state.config.fg?'Incompatible with Frame Generation':''},
-  {k:'pro_rt_half',l:'PS5 Pro Half-Res RT',s:'Base PS5 RT tier on Pro for higher FPS',t:'sw',m:'pro'},
-  {k:'pro_taa2u',l:'PS5 Pro Upscaler',s:'Use TAA2U instead of PSSR on PS5 Pro',t:'seg',vals:[0,1],names:['PSSR','TAA2U'],m:'pro'},
-  {k:'close_fix',l:'CE-108255-1 Close Fix',s:'Prevents crash when closing GTA VI',t:'sw'},
-  {k:'shortcuts',l:'DualSense Shortcuts',s:'L1+R1 + D-Pad / R3 live shortcuts (disable for phone cheat codes; see System tab)',t:'sw',live:1}
+  {k:'motion_blur',l:'动态模糊',s:'帧生成及快速转镜头时建议关闭',t:'sw'},
+  {k:'low_shadows',l:'低阴影档位',s:'档位 1 = 1280 阴影图（最好看）；2-3 为大幅裁剪',t:'seg',vals:[0,1,2,3],names:['原版','T1','T2','T3']},
+  {k:'low_reflections',l:'低反射',s:'128px 反射图，给 GPU 更多余量',t:'sw'},
+  {k:'low_volumetric',l:'低体积雾',s:'更轻的云与雾光线步进',t:'sw'},
+  {k:'low_bvh',l:'低光追 BVH',s:'更轻的光追加速结构',t:'sw'},
+  {k:'lod_scale',l:'启动 LOD 比例',s:'绘制距离 %（原版 = 默认）',t:'sel',vals:[0,60,70,80,90,100],names:['原版','60%','70%','80%','90%','100%']},
+  {k:'pro_highres',l:'PS5 Pro 高清堆',s:'PS5 Pro 上 res_pct &gt; 66% 时需要',t:'sw',m:'pro'},
+  {k:'base_highres',l:'基础版 PS5 高清堆',s:'实验性扩展内存堆，用于 res_pct &gt; 67%（与帧生成不兼容）',t:'sw',m:'base',dis:()=>+state.config.fg?'与帧生成不兼容':''},
+  {k:'pro_rt_half',l:'PS5 Pro 半分辨率光追',s:'在 Pro 上使用厚机光追档位以换取更高帧率',t:'sw',m:'pro'},
+  {k:'pro_taa2u',l:'PS5 Pro 上采样器',s:'PS5 Pro 上改用 TAA2U 而非 PSSR',t:'seg',vals:[0,1],names:['PSSR','TAA2U'],m:'pro'},
+  {k:'close_fix',l:'CE-108255-1 关闭修复',s:'防止关闭 GTA VI 时崩溃',t:'sw'},
+  {k:'shortcuts',l:'DualSense 快捷键',s:'L1+R1 + 十字键 / R3 实时快捷键（使用手机金手指时可关闭；见 系统 页）',t:'sw',live:1}
 ];
 const SLIDER_DEF=[
-  {k:'saturation',l:'Saturation',s:'Color vibrancy (0.00 = B&amp;W)',min:0,max:1.8,step:0.05},
-  {k:'exposure',l:'Exposure',s:'Brightness offset',min:-1.5,max:1.5,step:0.05},
-  {k:'color_temp',l:'Color Temperature',s:'Negative = cool blue, positive = warm sunset',min:-1.0,max:1.0,step:0.05},
-  {k:'bloom',l:'Bloom',s:'Glow intensity',min:0,max:2.5,step:0.1}
+  {k:'saturation',l:'饱和度',s:'色彩鲜艳度（0.00 = 黑白）',min:0,max:1.8,step:0.05},
+  {k:'exposure',l:'曝光',s:'亮度偏移',min:-1.5,max:1.5,step:0.05},
+  {k:'color_temp',l:'色温',s:'负值偏冷蓝，正值偏暖',min:-1.0,max:1.0,step:0.05},
+  {k:'bloom',l:'光晕',s:'光晕强度',min:0,max:2.5,step:0.1}
 ];
 const TOG_DEF=[
-  {k:'no_vignette',l:'Disable Vignette',s:'Removes dark screen corners'},
-  {k:'no_grain',l:'Disable Film Grain',s:'Cleaner image without noise'},
-  {k:'no_ca',l:'Disable Chromatic Aberration',s:'Removes RGB edge fringing'},
-  {k:'no_lens_dist',l:'Disable Lens Distortion',s:'Removes subtle fish-eye edge warp'}
+  {k:'no_vignette',l:'关闭暗角',s:'去除屏幕四角变暗'},
+  {k:'no_grain',l:'关闭胶片颗粒',s:'画面更干净，无噪点'},
+  {k:'no_ca',l:'关闭色差',s:'去除边缘 RGB 色散'},
+  {k:'no_lens_dist',l:'关闭镜头畸变',s:'去除细微鱼眼边缘扭曲'}
 ];
 const ASP_DEF=[{v:0,n:'16:9'},{v:1,n:'21:9'},{v:2,n:'32:9'}];
 
@@ -397,8 +397,8 @@ function renderPresetTiles(elId,list){
     const b=document.createElement('button');b.className='tile';
     const match=Object.entries(p.c).every(([k,v])=>(state.config[k]!=null?+state.config[k]:-99)===v);
     if(match)b.classList.add('sel');
-    b.innerHTML='<div class="tile-top"><div class="tile-n">'+p.n+'</div><span class="tile-tag">'+(match?'Active':p.t)+'</span></div><div class="tile-d">'+p.d+'</div>';
-    b.onclick=async()=>{Object.assign(state.config,p.c);renderAllCfg();await saveCfg('Applied: '+b.querySelector('.tile-n').textContent);};
+    b.innerHTML='<div class="tile-top"><div class="tile-n">'+p.n+'</div><span class="tile-tag">'+(match?'当前':p.t)+'</span></div><div class="tile-d">'+p.d+'</div>';
+    b.onclick=async()=>{Object.assign(state.config,p.c);renderAllCfg();await saveCfg('已应用：'+b.querySelector('.tile-n').textContent);};
     el.appendChild(b);
   });
 }
@@ -442,14 +442,14 @@ function renderAllCfg(){
   const scOn=state.config.shortcuts==null||+state.config.shortcuts!==0;
   const scL=document.getElementById('scList'),scN=document.getElementById('scNote');
   if(scL)scL.style.opacity=scOn?'1':'.45';
-  if(scN)scN.textContent=scOn?'Hold L1 + R1 (L2/R2 released) \u00b7 Active':'Disabled in Tuning \u2192 Graphics & Extras';
+  if(scN)scN.textContent=scOn?'按住 L1 + R1（松开 L2/R2）· 已启用':'已在 调校 → 画面与扩展 中禁用';
 }
 function renderVis(){
   const el=document.getElementById('presets');el.innerHTML='';
   VIS_PRESETS.forEach(p=>{
     const b=document.createElement('button');b.className='tile'+(state.preset===p.id?' sel':'');
     b.innerHTML='<div class="tile-top"><div class="tile-n">'+p.n+'</div><span class="swatch" style="background:'+p.c+'"></span></div><div class="tile-d">'+p.d+'</div>';
-    b.onclick=async()=>{state.preset=p.id;await fetch('/api/preset',{method:'POST',body:'preset='+p.id});await loadStatus(true);toast('Profile: '+b.querySelector('.tile-n').textContent);};
+    b.onclick=async()=>{state.preset=p.id;await fetch('/api/preset',{method:'POST',body:'preset='+p.id});await loadStatus(true);toast('风格：'+b.querySelector('.tile-n').textContent);};
     el.appendChild(b);
   });
 }
@@ -477,23 +477,23 @@ function renderCam(){
   const el=document.getElementById('camRows');el.innerHTML='';
   const fov=state.camera.fov_scale!=null?+state.camera.fov_scale:1;
   const r1=document.createElement('div');r1.className='row';
-  r1.innerHTML='<div><div class="rl">Camera FOV Multiplier</div><div class="rs">Wider field of view (0.70x &ndash; 1.40x)</div></div><div class="rng-wrap"><button class="stp" type="button">&minus;</button><input type="range" min="0.70" max="1.40" step="0.05" value="'+fov+'"><button class="stp" type="button">+</button><span class="val">'+fov.toFixed(2)+'x</span></div>';
+  r1.innerHTML='<div><div class="rl">镜头视野倍数</div><div class="rs">更宽的视野（0.70x – 1.40x）</div></div><div class="rng-wrap"><button class="stp" type="button">&minus;</button><input type="range" min="0.70" max="1.40" step="0.05" value="'+fov+'"><button class="stp" type="button">+</button><span class="val">'+fov.toFixed(2)+'x</span></div>';
   const fi=r1.querySelector('input'),fv=r1.querySelector('.val'),fb=r1.querySelectorAll('.stp');
   const applyFov=v=>{v=Math.round(Math.max(0.70,Math.min(1.40,v))*100)/100;fi.value=v;state.camera.fov_scale=v;fv.textContent=v.toFixed(2)+'x';fetch('/api/camera',{method:'POST',body:'fov_scale='+v.toFixed(2)});};
   fi.oninput=()=>applyFov(+fi.value);fb[0].onclick=()=>applyFov(+fi.value-0.05);fb[1].onclick=()=>applyFov(+fi.value+0.05);
   el.appendChild(r1);
   const r2=document.createElement('div');r2.className='row';
-  r2.innerHTML='<div><div class="rl">Ultrawide Aspect Ratio</div><div class="rs">Fix 3D proportions on 21:9 / 32:9 monitors</div></div><div class="seg"></div>';
+  r2.innerHTML='<div><div class="rl">超宽屏比例</div><div class="rs">修正 21:9 / 32:9 显示器上的 3D 比例</div></div><div class="seg"></div>';
   ASP_DEF.forEach(a=>{
     const b=document.createElement('button');b.className='seg-b'+(state.camera.aspect_mode===a.v?' on':'');b.textContent=a.n;
-    b.onclick=()=>{state.camera.aspect_mode=a.v;renderCam();fetch('/api/camera',{method:'POST',body:'aspect_mode='+a.v});toast('Aspect: '+a.n);};
+    b.onclick=()=>{state.camera.aspect_mode=a.v;renderCam();fetch('/api/camera',{method:'POST',body:'aspect_mode='+a.v});toast('比例：'+a.n);};
     r2.querySelector('.seg').appendChild(b);
   });
   el.appendChild(r2);
   [
-    {k:'sky_fix',l:'Sky &amp; Side Darkening Fix',s:'Removes edge darkening (POSTFX_DynamicGradient)'},
-    {k:'lod_lock',l:'LOD Lock 1.0',s:'Stops background LOD cuts (may cause driving rubberbanding &mdash; keep OFF if noticed)'},
-    {k:'quality_lock',l:'Action-Mode Quality Lock',s:'Blocks shadow/fog cuts during chases &amp; action'}
+    {k:'sky_fix',l:'天空与边缘变暗修复',s:'去除边缘变暗（POSTFX_DynamicGradient）'},
+    {k:'lod_lock',l:'LOD 锁定 1.0',s:'阻止背景 LOD 裁剪（可能导致驾驶画面回弹——如有请保持关闭）'},
+    {k:'quality_lock',l:'动作模式画质锁定',s:'追车与动作时阻止阴影/雾裁剪'}
   ].forEach(x=>{
     const on=!!state[x.k];
     const r=document.createElement('div');r.className='row';
@@ -514,47 +514,47 @@ function drawFt(){
   ftHist.forEach((ms,i)=>{const x=(i/(60-1))*w,y=h-Math.min(50,Math.max(0,ms))/50*h;if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);});
   ctx.stroke();
 }
-function hkTxt(v){return v===0?'Installed':(v===1?'Stock/Ready':(v===-2?'Cave Busy':'Error ('+v+')'));}
+function hkTxt(v){return v===0?'已安装':(v===1?'原版/就绪':(v===-2?'代码洞占用':'错误（'+v+')'));}
 function hkCls(v){return v>=0?'d-ok':(v===-2?'d-warn':'d-err');}
 async function loadDiag(){
   try{
     const d=await fetch('/api/diagnostics?dry_run=1').then(r=>r.json());
     const h=d.hooks||{};
     const items=[
-      ['Dry-Run Check',d.dry_ok?'Pass':'Mismatch',d.dry_ok?'d-ok':'d-warn'],
-      ['Timecycle Hook',hkTxt(h.timecycle),hkCls(h.timecycle)],
-      ['Camera FOV',hkTxt(h.cam_fov),hkCls(h.cam_fov)],
-      ['Camera Aspect',hkTxt(h.cam_aspect),hkCls(h.cam_aspect)],
-      ['FG Status',d.fg&&d.fg.enabled?(d.fg.flips+' flips / '+d.fg.skips+' skips'):'OFF',d.fg&&d.fg.enabled?'d-ok':''],
-      ['Compat Flags',d.compat_flags?('0x'+d.compat_flags.toString(16)):'Clean',d.compat_flags?'d-warn':'d-ok']
+      ['预演检查',d.dry_ok?'通过':'不匹配',d.dry_ok?'d-ok':'d-warn'],
+      ['Timecycle 钩子',hkTxt(h.timecycle),hkCls(h.timecycle)],
+      ['镜头视野',hkTxt(h.cam_fov),hkCls(h.cam_fov)],
+      ['镜头比例',hkTxt(h.cam_aspect),hkCls(h.cam_aspect)],
+      ['帧生成状态',d.fg&&d.fg.enabled?(d.fg.flips+' flips / '+d.fg.skips+' skips'):'OFF',d.fg&&d.fg.enabled?'d-ok':''],
+      ['兼容标志',d.compat_flags?('0x'+d.compat_flags.toString(16)):'干净',d.compat_flags?'d-warn':'d-ok']
     ];
     document.getElementById('diagGrid').innerHTML=items.map(x=>'<div class="d-item '+x[2]+'">'+x[0]+'<b>'+x[1]+'</b></div>').join('');
   }catch(e){}
 }
-document.getElementById('btnRefDiag').onclick=()=>loadDiag().then(()=>toast('Diagnostics refreshed'));
-document.getElementById('btnSaveCfg').onclick=()=>saveCfg('Saved to /data/vicetuner/config.txt');
+document.getElementById('btnRefDiag').onclick=()=>loadDiag().then(()=>toast('诊断已刷新'));
+document.getElementById('btnSaveCfg').onclick=()=>saveCfg('已保存到 /data/vicetuner/config.txt');
 document.getElementById('btnResetCfg').onclick=async()=>{
   state.config={fps:60,fg:0,fg_mode:1,fg_sharpness:0,fg_depth_fx:0,fg_dof_focus:50,reflex:0,atw:1,lfc:0,shortcuts:1,drs:0,refresh_hz:0,res_pct:50,output_res:0,weather_fix:0,auto_fps:0,low_shadows:0,low_reflections:0,low_volumetric:0,low_bvh:0,lod_scale:0,motion_blur:1,pro_highres:0,base_highres:0,pro_rt_half:0,pro_taa2u:0,close_fix:1};
-  renderAllCfg();await saveCfg('Config reset to defaults');
+  renderAllCfg();await saveCfg('配置已恢复默认');
 };
-document.getElementById('btnResetSliders').onclick=async()=>{await fetch('/api/preset',{method:'POST',body:'preset=0'});await loadStatus(true);toast('Sliders reset');};
-document.getElementById('btnResetCam').onclick=async()=>{state.camera={fov_scale:1,aspect_mode:0};state.sky_fix=0;state.lod_lock=0;state.quality_lock=0;await fetch('/api/camera',{method:'POST',body:'fov_scale=1.00&aspect_mode=0'});await fetch('/api/antidowngrade',{method:'POST',body:'sky_fix=0&lod_lock=0&quality_lock=0'});renderCam();toast('Camera & Anti-Downgrade reset');};
+document.getElementById('btnResetSliders').onclick=async()=>{await fetch('/api/preset',{method:'POST',body:'preset=0'});await loadStatus(true);toast('滑块已重置');};
+document.getElementById('btnResetCam').onclick=async()=>{state.camera={fov_scale:1,aspect_mode:0};state.sky_fix=0;state.lod_lock=0;state.quality_lock=0;await fetch('/api/camera',{method:'POST',body:'fov_scale=1.00&aspect_mode=0'});await fetch('/api/antidowngrade',{method:'POST',body:'sky_fix=0&lod_lock=0&quality_lock=0'});renderCam();toast('镜头与防降质已重置');};
 
 function cfgText(){return Object.entries(state.config).map(([k,v])=>k+'='+v).join('\n');}
 function copyText(txt,msg){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(()=>toast(msg),()=>fallbackCopy(txt,msg));}else fallbackCopy(txt,msg);}
-function fallbackCopy(txt,msg){const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg);}catch(e){toast('Copy failed — use Download Report');}document.body.removeChild(ta);}
+function fallbackCopy(txt,msg){const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg);}catch(e){toast('复制失败——请用下载报告');}document.body.removeChild(ta);}
 async function buildReport(){
   const [dg,lg]=await Promise.all([fetch('/api/diagnostics?dry_run=1').then(r=>r.text()).catch(()=>'{}'),fetch('/api/log').then(r=>r.text()).catch(()=>'')]);
-  return 'ViceTuner '+document.getElementById('ver').textContent+' Bug Report\nSystem: '+document.getElementById('sysBar').textContent+'\n\n--- config.txt ---\n'+cfgText()+'\n\n--- diagnostics ---\n'+dg+'\n\n--- vicetuner.log (tail) ---\n'+lg;
+  return 'ViceTuner '+document.getElementById('ver').textContent+' Bug 报告\n系统：'+document.getElementById('sysBar').textContent+'\n\n--- config.txt ---\n'+cfgText()+'\n\n--- diagnostics ---\n'+dg+'\n\n--- vicetuner.log (tail) ---\n'+lg;
 }
-document.getElementById('btnCopyRep').onclick=async()=>{const rep=await buildReport();copyText(rep,'Report copied for Discord');};
-document.getElementById('btnDlRep').onclick=async()=>{const rep=await buildReport();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rep],{type:'text/plain'}));a.download='vicetuner-report.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);toast('Downloaded vicetuner-report.txt');};
-document.getElementById('btnGhIssue').onclick=async()=>{const rep=await buildReport();const body=rep.length>5500?rep.slice(0,5500)+'\n...(truncated — attach downloaded vicetuner-report.txt for full log)':rep;window.open('https://github.com/HSgod/ViceTuner/issues/new?title='+encodeURIComponent('[Bug '+document.getElementById('ver').textContent+'] ')+'&body='+encodeURIComponent('Describe what happened:\n\n```text\n'+body+'\n```'),'_blank');};
-document.getElementById('btnCopyCfg').onclick=()=>copyText(cfgText(),'Config copied to clipboard');
+document.getElementById('btnCopyRep').onclick=async()=>{const rep=await buildReport();copyText(rep,'报告已复制（可发 Discord）');};
+document.getElementById('btnDlRep').onclick=async()=>{const rep=await buildReport();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rep],{type:'text/plain'}));a.download='vicetuner-report.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);toast('已下载 vicetuner-report.txt');};
+document.getElementById('btnGhIssue').onclick=async()=>{const rep=await buildReport();const body=rep.length>5500?rep.slice(0,5500)+'\n...（已截断——完整日志请附上下载的 vicetuner-report.txt）':rep;window.open('https://github.com/HSgod/ViceTuner/issues/new?title='+encodeURIComponent('[Bug '+document.getElementById('ver').textContent+'] ')+'&body='+encodeURIComponent('请描述发生了什么：\n\n```text\n'+body+'\n```'),'_blank');};
+document.getElementById('btnCopyCfg').onclick=()=>copyText(cfgText(),'配置已复制到剪贴板');
 document.getElementById('btnImpCfg').onclick=async()=>{
-  const raw=prompt('Paste config.txt lines (key=value):');if(!raw)return;
+  const raw=prompt('粘贴 config.txt 内容（key=value）：');if(!raw)return;
   let n=0;raw.split(/\r?\n/).forEach(l=>{const m=l.trim().match(/^([a-z0-9_]+)\s*=\s*([^\s#]+)/i);if(!m)return;const k=m[1],v=m[2];if(k in state.config){state.config[k]=(v==='auto'?0:+v);n++;}});
-  if(n>0){renderAllCfg();await saveCfg('Imported '+n+' setting(s)');}else toast('No valid config keys found');
+  if(n>0){renderAllCfg();await saveCfg('已导入 '+n+' 项设置');}else toast('没有找到有效的配置项');
 };
 
 async function loadStatus(full=true){
@@ -563,24 +563,24 @@ async function loadStatus(full=true){
     document.getElementById('ver').textContent='v'+j.version;
     const fgAct=j.config&&j.config.fg===1&&j.fg_flips>0;
     const fgMult=(j.config&&j.config.fg_mode===2)?3:2;
-    document.getElementById('fps').textContent=j.live_fps>0?(fgAct?(Math.round(j.live_fps)+' \u2192 '+Math.round(j.live_fps*fgMult)+' FPS'):(j.live_fps.toFixed(1)+' FPS')):'-- FPS';
+    document.getElementById('fps').textContent=j.live_fps>0?(fgAct?(Math.round(j.live_fps)+' \u2192 '+Math.round(j.live_fps*fgMult)+' FPS'):(j.live_fps.toFixed(1)+' FPS')):'-- 帧';
     const te=document.getElementById('tmp');
-    if(j.cpu_temp_c>0){te.style.display='inline-flex';te.innerHTML=j.cpu_temp_c+'&deg;C';}else te.style.display='none';
+    if(j.cpu_temp_c>0){te.style.display='inline-flex';te.innerHTML=j.cpu_temp_c+'℃';}else te.style.display='none';
     document.getElementById('dot').className='dot'+(j.game_attached?' ok':'');
-    document.getElementById('st').textContent=j.game_attached?'GTA VI (PID '+j.pid+')':'Waiting for GTA VI';
+    document.getElementById('st').textContent=j.game_attached?'GTA VI（PID '+j.pid+')':'等待 GTA VI 启动';
     document.getElementById('warnBar').classList.toggle('show',!!j.fg_conflict);
     const cb=document.getElementById('compatBar');
-    if(j.compat_warn){cb.innerHTML='<b>Config notice:</b> '+j.compat_warn;cb.classList.add('show');}else cb.classList.remove('show');
-    const mdl=j.is_pro?'PS5 Pro':'PS5 Fat / Slim';
+    if(j.compat_warn){cb.innerHTML='<b>配置提示：</b> '+j.compat_warn;cb.classList.add('show');}else cb.classList.remove('show');
+    const mdl=j.is_pro?'PS5 Pro':'PS5 厚机 / 薄机';
     const fw=j.fw_str&&j.fw_str!=='0.00'?'FW '+j.fw_str:'FW --';
-    const hz=j.game_attached?(j.hz120?'120 Hz':'60 Hz'):'Display --';
-    const vrrTag=j.vrr_on===1?(' &middot; <b>VRR ON</b>'+(j.vrr_min_hz&&j.vrr_max_hz?' ('+j.vrr_min_hz+'-'+j.vrr_max_hz+'Hz)':'')):(j.vrr_on===0?' &middot; VRR OFF':'');
-    const th=j.cpu_temp_c>0?('CPU '+j.cpu_temp_c+'&deg;C'+(j.soc_temp_c>0?' / SoC '+j.soc_temp_c+'&deg;C':'')):'';
+    const hz=j.game_attached?(j.hz120?'120 Hz':'60 Hz'):'显示 --';
+    const vrrTag=j.vrr_on===1?(' &middot; <b>VRR 开</b>'+(j.vrr_min_hz&&j.vrr_max_hz?' ('+j.vrr_min_hz+'-'+j.vrr_max_hz+'Hz)':'')):(j.vrr_on===0?' &middot; VRR 关':'');
+    const th=j.cpu_temp_c>0?('CPU '+j.cpu_temp_c+'℃'+(j.soc_temp_c>0?' / SoC '+j.soc_temp_c+'℃':'')):'';
     document.getElementById('sysBar').innerHTML='<span><b>'+mdl+'</b> &middot; '+fw+(j.title_id?' &middot; <b>'+j.title_id+'</b>':'')+' &middot; '+hz+vrrTag+'</span>'+(th?'<span><b>'+th+'</b></span>':'');
     const ftMs=j.fg_avg_dt_us>0?(j.fg_avg_dt_us/1000):(j.live_fps>0?(1000/j.live_fps):0);
     if(ftMs>0){ftHist.push(ftMs);if(ftHist.length>60)ftHist.shift();drawFt();}
-    const fgLbl=j.config&&j.config.fg?(j.config.fg_mode===2?'ON (Smooth 3x)':(j.config.fg_mode===1?'ON (Smooth 2x)':'ON (Low-Latency)')):'OFF';
-    document.getElementById('infoTxt').innerHTML='<span>FrameTime: <b>'+(ftMs>0?ftMs.toFixed(1)+' ms':'--')+'</b> &middot; FG: <b>'+fgLbl+'</b> &middot; Flips: <b>'+(j.fg_flips||0)+'</b> &middot; Skips: <b>'+(j.fg_skips||0)+'</b>'+(j.lfc_rate>=0?' &middot; LFC: <b>rate '+j.lfc_rate+'</b> ('+(j.lfc_changes||0)+')':'')+'</span>'+(j.drs_pct>0?'<span>Scale: <b>'+j.drs_pct+'%</b></span>':'');
+    const fgLbl=j.config&&j.config.fg?(j.config.fg_mode===2?'开（平滑 3x）':(j.config.fg_mode===1?'开（平滑 2x）':'开（低延迟）')):'OFF';
+    document.getElementById('infoTxt').innerHTML='<span>帧时间：<b>'+(ftMs>0?ftMs.toFixed(1)+' ms':'--')+'</b>  · FG：<b>'+fgLbl+'</b> · 翻转：<b>'+(j.fg_flips||0)+'</b> · 跳过：<b>'+(j.fg_skips||0)+'</b>'+(j.lfc_rate>=0?' · LFC：<b>速率 '+j.lfc_rate+'</b> ('+(j.lfc_changes||0)+')':'')+'</span>'+(j.drs_pct>0?'<span>比例：<b>'+j.drs_pct+'%</b></span>':'');
     const noFg=j.game_attached&&!j.fg_reg_state?1:0;
     const vrrOn=typeof j.vrr_on==='number'?j.vrr_on:-1;
     if(noFg!==state.no_fg||vrrOn!==state.vrr_on){state.no_fg=noFg;state.vrr_on=vrrOn;if(!full)renderAllCfg();}

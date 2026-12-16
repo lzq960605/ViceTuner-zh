@@ -47,22 +47,22 @@ const uint8_t VT_TC_CAVE_BYTES[160] = {
 };
 
 static const char *const PRESET_NAMES[VT_PRESET_COUNT] = {
-    "Stock",
-    "Vice City Neon",
-    "Crisp & Clear",
-    "Filmic Cinema",
-    "Clear Night",
-    "Miami Sunset",
-    "OLED True Black",
-    "Natural Daylight",
-    "Gritty Liberty",
-    "Neo-Noir B&W",
-    "Cyberpunk 2084",
-    "80s VHS Retro",
-    "Tropical HDR",
-    "Teal & Orange",
-    "Vintage Sepia",
-    "Emerald Cinema"
+    "原版",
+    "罪恶都市霓虹",
+    "清晰锐利",
+    "电影胶片",
+    "清澈夜景",
+    "迈阿密日落",
+    "OLED 真黑",
+    "自然日光",
+    "硬派自由城",
+    "新黑色电影 黑白",
+    "赛博朋克 2084",
+    "80 年代 VHS 复古",
+    "热带 HDR",
+    "青橙色调",
+    "复古棕褐",
+    "翡翠电影"
 };
 
 const char *vt_preset_name(uint32_t preset_id) {
